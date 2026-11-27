@@ -1,0 +1,1598 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja 7 Pindamonhangaba | Catálogo & Ofertas até R$ 7,99</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary-blue: #0A4D9C;
+            --dark-blue: #063268;
+            --brand-orange: #FF5500;
+            --brand-orange-hover: #E04800;
+            --brand-yellow: #FFD000;
+            --bg-light: #F8FAFC;
+            --text-dark: #1E293B;
+            --text-muted: #64748B;
+            --white: #FFFFFF;
+            --whatsapp-green: #25D366;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, .badge-price, .price-tag {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background-color: var(--dark-blue);
+            color: var(--white);
+            text-align: center;
+            padding: 9px 16px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+        }
+
+        .top-bar span {
+            color: var(--brand-yellow);
+            font-weight: 800;
+        }
+
+        /* Header / Navbar */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 14px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+
+        .logo-badge {
+            background: linear-gradient(135deg, var(--primary-blue), #1668C4);
+            color: var(--white);
+            padding: 6px 14px;
+            border-radius: 12px;
+            font-weight: 900;
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+            border: 2px solid var(--brand-yellow);
+            box-shadow: 0 4px 10px rgba(10, 77, 156, 0.2);
+        }
+
+        .logo-badge span {
+            color: var(--brand-orange);
+            font-size: 1.7rem;
+            margin-left: 2px;
+            text-shadow: 1px 1px 0px var(--white);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-text strong {
+            color: var(--primary-blue);
+            font-size: 1.05rem;
+            line-height: 1.1;
+        }
+
+        .logo-text small {
+            color: var(--text-muted);
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 24px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 0.92rem;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--brand-orange);
+        }
+
+        .nav-cta {
+            background-color: var(--whatsapp-green);
+            color: var(--white);
+            padding: 10px 18px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+        }
+
+        .nav-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(37, 211, 102, 0.4);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, #0D62C9 60%, var(--brand-orange) 140%);
+            color: var(--white);
+            padding: 64px 24px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .hero-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(6px);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+        }
+
+        .hero-tag i {
+            color: var(--brand-yellow);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            line-height: 1.15;
+            margin-bottom: 16px;
+        }
+
+        .hero h1 .highlight {
+            color: var(--brand-yellow);
+            display: block;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            opacity: 0.94;
+            margin-bottom: 28px;
+            max-width: 560px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .btn-primary {
+            background-color: var(--brand-orange);
+            color: var(--white);
+            padding: 14px 26px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.98rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.2s;
+            box-shadow: 0 8px 20px rgba(255, 85, 0, 0.35);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--brand-orange-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background-color: var(--white);
+            color: var(--primary-blue);
+            padding: 14px 26px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.98rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.2s;
+        }
+
+        .btn-secondary:hover {
+            background-color: #F1F5F9;
+            transform: translateY(-2px);
+        }
+
+        /* Price Stamp Card in Hero */
+        .hero-card {
+            background: var(--white);
+            color: var(--text-dark);
+            border-radius: 24px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            border: 4px solid var(--brand-yellow);
+        }
+
+        .hero-card-ribbon {
+            background: var(--brand-orange);
+            color: var(--white);
+            font-weight: 800;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            padding: 6px 18px;
+            border-radius: 50px;
+            display: inline-block;
+            margin-bottom: 12px;
+        }
+
+        .hero-card .price-label {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+        }
+
+        .hero-card .price-value {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3.8rem;
+            font-weight: 900;
+            color: var(--brand-orange);
+            line-height: 1;
+            margin: 8px 0 14px;
+        }
+
+        .hero-card .price-value small {
+            font-size: 1.5rem;
+            vertical-align: super;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            border-top: 1px solid #E2E8F0;
+            padding-top: 16px;
+            margin-top: 10px;
+        }
+
+        .stat-item strong {
+            display: block;
+            font-size: 1.2rem;
+            color: var(--primary-blue);
+        }
+
+        .stat-item span {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        /* Promo / Sorteio Banner */
+        .promo-banner-wrap {
+            max-width: 1200px;
+            margin: -28px auto 0;
+            padding: 0 24px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .promo-banner {
+            background: linear-gradient(90deg, #B91C1C 0%, #EA580C 55%, #D97706 100%);
+            color: var(--white);
+            border-radius: 20px;
+            padding: 24px 32px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            box-shadow: 0 12px 30px rgba(234, 88, 12, 0.3);
+            border: 3px solid var(--brand-yellow);
+        }
+
+        .promo-info {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .promo-icon {
+            width: 58px;
+            height: 58px;
+            border-radius: 16px;
+            background: var(--brand-yellow);
+            color: #991B1B;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            flex-shrink: 0;
+        }
+
+        .promo-badge {
+            background: rgba(0, 0, 0, 0.25);
+            padding: 3px 10px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .promo-info h3 {
+            font-size: 1.35rem;
+            margin: 4px 0 2px;
+        }
+
+        .promo-info p {
+            font-size: 0.9rem;
+            opacity: 0.95;
+        }
+
+        .promo-btn {
+            background: var(--brand-yellow);
+            color: #7C2D12;
+            padding: 12px 22px;
+            border-radius: 12px;
+            font-weight: 800;
+            text-decoration: none;
+            font-size: 0.92rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: transform 0.2s;
+            white-space: nowrap;
+        }
+
+        .promo-btn:hover {
+            transform: scale(1.04);
+        }
+
+        /* Section Common */
+        .section {
+            padding: 68px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-header span {
+            color: var(--brand-orange);
+            font-weight: 800;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+        }
+
+        .section-header h2 {
+            font-size: 2.2rem;
+            color: var(--primary-blue);
+            margin-top: 6px;
+            font-weight: 800;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            max-width: 620px;
+            margin: 10px auto 0;
+        }
+
+        /* Catalog Filter & Search */
+        .catalog-controls {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            margin-bottom: 32px;
+            align-items: center;
+        }
+
+        .search-box {
+            position: relative;
+            width: 100%;
+            max-width: 460px;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 13px 20px 13px 44px;
+            border-radius: 50px;
+            border: 2px solid #CBD5E1;
+            font-family: inherit;
+            font-size: 0.95rem;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .search-box input:focus {
+            border-color: var(--primary-blue);
+        }
+
+        .search-box i {
+            position: absolute;
+            left: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-muted);
+        }
+
+        .filter-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .filter-btn {
+            background: var(--white);
+            border: 1px solid #CBD5E1;
+            color: var(--text-dark);
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.86rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--brand-orange);
+            color: var(--brand-orange);
+        }
+
+        .filter-btn.active {
+            background: var(--primary-blue);
+            color: var(--white);
+            border-color: var(--primary-blue);
+        }
+
+        /* Product Cards Grid */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+            gap: 24px;
+        }
+
+        .product-card {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid #E2E8F0;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.25s, box-shadow 0.25s;
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 14px 30px rgba(10, 77, 156, 0.12);
+            border-color: var(--brand-orange);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            background: var(--brand-orange);
+            color: var(--white);
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            padding: 4px 10px;
+            border-radius: 50px;
+            z-index: 2;
+            box-shadow: 0 2px 8px rgba(255, 85, 0, 0.3);
+        }
+
+        .product-badge.super-deal {
+            background: #16A34A;
+        }
+
+        .product-visual {
+            height: 165px;
+            background: linear-gradient(135deg, #EFF6FF 0%, #FFF7ED 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            border-bottom: 1px solid #F1F5F9;
+        }
+
+        .product-visual i {
+            font-size: 3.4rem;
+            color: var(--primary-blue);
+            transition: transform 0.25s;
+        }
+
+        .product-card:hover .product-visual i {
+            transform: scale(1.1);
+            color: var(--brand-orange);
+        }
+
+        .product-body {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .product-category {
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: var(--brand-orange);
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+
+        .product-title {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+            line-height: 1.3;
+        }
+
+        .product-features {
+            list-style: none;
+            margin-bottom: 16px;
+            flex-grow: 1;
+        }
+
+        .product-features li {
+            font-size: 0.84rem;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 4px;
+        }
+
+        .product-features li i {
+            color: #16A34A;
+            font-size: 0.78rem;
+        }
+
+        .product-footer {
+            border-top: 1px dashed #E2E8F0;
+            padding-top: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .price-box {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .price-box small {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        .price-tag {
+            font-size: 1.55rem;
+            font-weight: 900;
+            color: var(--primary-blue);
+            line-height: 1.1;
+        }
+
+        .price-tag.highlight-green {
+            color: #16A34A;
+        }
+
+        .btn-zap-item {
+            background: var(--whatsapp-green);
+            color: var(--white);
+            padding: 9px 14px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.82rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: background 0.2s;
+        }
+
+        .btn-zap-item:hover {
+            background: #1EBE5D;
+        }
+
+        /* Categories Section */
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .category-card {
+            background: var(--white);
+            border-radius: 18px;
+            padding: 24px 20px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            border: 1px solid #E2E8F0;
+            transition: all 0.25s ease;
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--brand-orange);
+        }
+
+        .cat-icon {
+            width: 58px;
+            height: 58px;
+            border-radius: 14px;
+            background: #EFF6FF;
+            color: var(--primary-blue);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin: 0 auto 14px;
+            transition: all 0.25s;
+        }
+
+        .category-card:hover .cat-icon {
+            background: var(--brand-orange);
+            color: var(--white);
+        }
+
+        .category-card h3 {
+            font-size: 1.08rem;
+            margin-bottom: 6px;
+        }
+
+        .category-card p {
+            font-size: 0.86rem;
+            color: var(--text-muted);
+        }
+
+        /* Reviews Section */
+        .reviews-wrapper {
+            background-color: var(--white);
+            padding: 68px 24px;
+            border-top: 1px solid #E2E8F0;
+            border-bottom: 1px solid #E2E8F0;
+        }
+
+        .reviews-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .google-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #FFFBEB;
+            border: 1px solid #FDE68A;
+            padding: 8px 18px;
+            border-radius: 50px;
+            margin-bottom: 16px;
+            font-weight: 700;
+            color: #92400E;
+        }
+
+        .stars {
+            color: #F59E0B;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+
+        .review-card {
+            background: var(--bg-light);
+            padding: 26px;
+            border-radius: 18px;
+            border: 1px solid #E2E8F0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .review-text {
+            font-size: 0.94rem;
+            color: var(--text-dark);
+            margin: 12px 0 18px;
+            font-style: italic;
+        }
+
+        .reviewer {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .reviewer-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--primary-blue);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        .reviewer-info strong {
+            display: block;
+            font-size: 0.92rem;
+        }
+
+        .reviewer-info span {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+        }
+
+        /* Location & Hours */
+        .location-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.15fr;
+            gap: 32px;
+            align-items: stretch;
+        }
+
+        .contact-box {
+            background: var(--white);
+            padding: 32px;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            border: 1px solid #E2E8F0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .hours-cards {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin: 18px 0;
+        }
+
+        .hour-pill {
+            background: #EFF6FF;
+            border: 1px solid #BFDBFE;
+            padding: 12px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .hour-pill strong {
+            display: block;
+            font-size: 0.78rem;
+            color: var(--brand-orange);
+            text-transform: uppercase;
+        }
+
+        .hour-pill span {
+            display: block;
+            font-weight: 800;
+            color: var(--primary-blue);
+            font-size: 0.98rem;
+            margin: 2px 0;
+        }
+
+        .hour-pill small {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+        }
+
+        .info-list {
+            list-style: none;
+            margin: 16px 0 22px;
+        }
+
+        .info-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            margin-bottom: 16px;
+        }
+
+        .info-list i {
+            color: var(--brand-orange);
+            font-size: 1.2rem;
+            margin-top: 4px;
+        }
+
+        .info-list strong {
+            display: block;
+            color: var(--primary-blue);
+            font-size: 0.92rem;
+        }
+
+        .info-list span, .info-list a {
+            color: var(--text-dark);
+            font-size: 0.92rem;
+            text-decoration: none;
+        }
+
+        .info-list a:hover {
+            color: var(--brand-orange);
+            text-decoration: underline;
+        }
+
+        .map-frame {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            min-height: 380px;
+            border: 1px solid #E2E8F0;
+        }
+
+        .map-frame iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-blue);
+            color: var(--white);
+            padding: 44px 24px 24px;
+            margin-top: 32px;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 24px;
+            padding-bottom: 28px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 14px;
+        }
+
+        .social-links a {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+
+        .social-links a:hover {
+            background: var(--brand-orange);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 22px;
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Floating WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background-color: var(--whatsapp-green);
+            color: var(--white);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45);
+            z-index: 1000;
+            text-decoration: none;
+            transition: transform 0.2s;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.08);
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .hero-container, .location-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+            .nav-links {
+                display: none;
+            }
+            .hours-cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="top-bar">
+        💙 A loja mais barata de Pinda! Produtos incríveis por <span>ATÉ R$ 7,99</span> • Aberto de Seg a Sex (8h–19h) e Sáb (8h–16h)!
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-badge">Loja<span>7</span></div>
+                <div class="logo-text">
+                    <strong>Pindamonhangaba</strong>
+                    <small>Sempre perto de você!</small>
+                </div>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#catalogo">Mais Vendidos</a></li>
+                <li><a href="#departamentos">Departamentos</a></li>
+                <li><a href="#avaliacoes">Avaliações (5,0 ★)</a></li>
+                <li><a href="#localizacao">Horários & Endereço</a></li>
+            </ul>
+
+            <a href="https://wa.me/5554999633535?text=Olá!%20Vi%20o%20catálogo%20da%20Loja%207%20Pindamonhangaba%20e%20gostaria%20de%20saber%20sobre%20a%20disponibilidade%20de%20um%20produto." target="_blank" class="nav-cta">
+                <i class="fa-brands fa-whatsapp"></i> Chamar no Zap
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div>
+                <div class="hero-tag">
+                    <i class="fa-solid fa-star"></i> Nota 5,0 no Google • +13 Mil Seguidores no Instagram
+                </div>
+                <h1>
+                    Achadinhos incríveis,
+                    <span class="highlight">tudo por até R$ 7,99!</span>
+                </h1>
+                <p>
+                    Confira os produtos mais vendidos da semana em utilidades domésticas, organização, cozinha, beleza e infantil bem no centro de Pindamonhangaba.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#catalogo" class="btn-primary">
+                        <i class="fa-solid fa-bag-shopping"></i> Ver Catálogo de Produtos
+                    </a>
+                    <a href="https://instagram.com/loja7pindamonhangaba" target="_blank" class="btn-secondary">
+                        <i class="fa-brands fa-instagram"></i> @loja7pindamonhangaba
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="hero-card-ribbon">Preço Máximo na Loja</div>
+                <div class="price-label">Produtos selecionados por até</div>
+                <div class="price-value"><small>R$</small>7,99</div>
+                <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 10px;">
+                    Novidades toda semana na Av. Dr. Jorge Tibiriçá, nº 25 - Centro!
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <strong>5,0 ★</strong>
+                        <span>Avaliação Google</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>+13 Mil</strong>
+                        <span>Clientes no Insta</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sorteio Oficial Banner -->
+    <div class="promo-banner-wrap">
+        <div class="promo-banner">
+            <div class="promo-info">
+                <div class="promo-icon">
+                    <i class="fa-solid fa-gift"></i>
+                </div>
+                <div>
+                    <span class="promo-badge">Mega Sorteio de Final de Ano</span>
+                    <h3>Concorra a uma Air Fryer Mondial!</h3>
+                    <p>Sorteio dia <strong>31/12</strong> • Siga @loja7pindamonhangaba, curta a foto oficial, marque 3 amigos e compartilhe nos stories.</p>
+                </div>
+            </div>
+            <a href="https://instagram.com/loja7pindamonhangaba" target="_blank" class="promo-btn">
+                <i class="fa-brands fa-instagram"></i> Participar no Instagram
+            </a>
+        </div>
+    </div>
+
+    <!-- Catalog / Best Sellers Section -->
+    <section id="catalogo" class="section">
+        <div class="section-header">
+            <span>Direto das nossas últimas postagens</span>
+            <h2>Mais Vendidos & Novidades</h2>
+            <p>Filtre por categoria ou pesquise o item que você procura e consulte disponibilidade direto pelo WhatsApp.</p>
+        </div>
+
+        <!-- Search and Filter Controls -->
+        <div class="catalog-controls">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="searchInput" placeholder="Buscar produto (ex: garrafa, espátula, tempero, paleta...)">
+            </div>
+
+            <div class="filter-tabs" id="filterTabs">
+                <button class="filter-btn active" data-filter="todos">Todos (20)</button>
+                <button class="filter-btn" data-filter="cozinha">Cozinha & Mesa</button>
+                <button class="filter-btn" data-filter="organizacao">Organização & Casa</button>
+                <button class="filter-btn" data-filter="beleza">Beleza & Banho</button>
+                <button class="filter-btn" data-filter="infantil">Infantil & Acessórios</button>
+            </div>
+        </div>
+
+        <!-- Products Grid (Populated via JS with all items from Instagram) -->
+        <div class="products-grid" id="productsGrid"></div>
+    </section>
+
+    <!-- Departments Section -->
+    <section id="departamentos" class="section" style="padding-top: 10px;">
+        <div class="section-header">
+            <span>Variedade completa</span>
+            <h2>Nossos Departamentos</h2>
+            <p>De tudo um pouco para facilitar sua rotina, organizar a casa e presentear gastando pouco.</p>
+        </div>
+
+        <div class="categories-grid">
+            <div class="category-card">
+                <div class="cat-icon"><i class="fa-solid fa-kitchen-set"></i></div>
+                <h3>Utilidades Domésticas</h3>
+                <p>Utensílios de silicone, inox, canecas de vidro, porta-sal e temperos especiais.</p>
+            </div>
+
+            <div class="category-card">
+                <div class="cat-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
+                <h3>Organização & Casa</h3>
+                <p>Cestos organizadores multiuso, ganchos adesivos sem furo e protetores de porta.</p>
+            </div>
+
+            <div class="category-card">
+                <div class="cat-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                <h3>Maquiagem & Banho</h3>
+                <p>Paletas de glitter, esponja bucha vegetal 100% natural e itens de autocuidado.</p>
+            </div>
+
+            <div class="category-card">
+                <div class="cat-icon"><i class="fa-solid fa-child-reaching"></i></div>
+                <h3>Infantil & Brinquedos</h3>
+                <p>Copos infantis com alça, unhas postiças infantis, mechas coloridas e brinquedos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="avaliacoes" class="reviews-wrapper">
+        <div class="reviews-container">
+            <div class="section-header">
+                <div class="google-badge">
+                    <i class="fa-brands fa-google"></i>
+                    <span>5,0 de 5,0 estrelas</span>
+                    <span class="stars">★★★★★</span>
+                </div>
+                <h2>Quem compra na Loja 7 recomenda!</h2>
+                <p>Confira o que nossos clientes de Pindamonhangaba dizem sobre nossos preços e atendimento.</p>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div>
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">
+                            "Ótima loja, ótimas opções e ótimos colaboradores. Eu e a minha mãe fomos muito bem atendidos por todos, especialmente pela Ana Livia, ela foi super carismática e nos informou sobre os produtos e sobre a loja. Nota 10!"
+                        </p>
+                    </div>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">RM</div>
+                        <div class="reviewer-info">
+                            <strong>Regyna Mariano</strong>
+                            <span>Avaliação no Google</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div>
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">
+                            "Loja popular com preços acessíveis, com produtos variados. Várias opções de decoração, utilidades domésticas, brinquedos e maquiagem."
+                        </p>
+                    </div>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">RB</div>
+                        <div class="reviewer-info">
+                            <strong>Rosana Belló Teixeira Leite</strong>
+                            <span>Local Guide • Google</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div>
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">
+                            "Loja maravilhosa, tem de tudo um pouco e um ótimo atendimento. Sempre encontro o que preciso com um preço muito justo!"
+                        </p>
+                    </div>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">TB</div>
+                        <div class="reviewer-info">
+                            <strong>Thayla Bicudo</strong>
+                            <span>Avaliação no Google</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Hours Section -->
+    <section id="localizacao" class="section">
+        <div class="section-header">
+            <span>Visite nossa loja física</span>
+            <h2>Horários & Localização</h2>
+            <p>Não fechamos ao meio-dia! Venha aproveitar nossas ofertas no coração de Pindamonhangaba.</p>
+        </div>
+
+        <div class="location-grid">
+            <div class="contact-box">
+                <div>
+                    <h3 style="color: var(--primary-blue); font-size: 1.4rem;">Loja 7 Pindamonhangaba</h3>
+                    <p style="color: var(--text-muted); font-size: 0.92rem; margin-top: 4px;">Sempre perto de você com os melhores achadinhos da cidade.</p>
+
+                    <div class="hours-cards">
+                        <div class="hour-pill">
+                            <strong>Segunda a Sexta</strong>
+                            <span>8h às 19h</span>
+                            <small>Sem fechar ao meio-dia</small>
+                        </div>
+                        <div class="hour-pill">
+                            <strong>Sábados</strong>
+                            <span>8h às 16h</span>
+                            <small>Sem fechar ao meio-dia</small>
+                        </div>
+                    </div>
+
+                    <ul class="info-list">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <strong>Endereço</strong>
+                                <span>Av. Doutor Jorge Tibiriçá, nº 25 - Centro, Pindamonhangaba - SP, 12400-460</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <div>
+                                <strong>Telefone / WhatsApp</strong>
+                                <a href="https://wa.me/5554999633535" target="_blank">(54) 99963-3535</a>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-brands fa-instagram"></i>
+                            <div>
+                                <strong>Instagram Oficial</strong>
+                                <a href="https://instagram.com/loja7pindamonhangaba" target="_blank">@loja7pindamonhangaba</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <a href="https://www.google.com/maps/search/?api=1&query=Av.+Dr.+Jorge+Tibiriçá,+25+-+Centro,+Pindamonhangaba+-+SP,+12400-460" target="_blank" class="btn-primary" style="justify-content: center;">
+                    <i class="fa-solid fa-diamond-turn-right"></i> Abrir Rota no Google Maps
+                </a>
+            </div>
+
+            <div class="map-frame">
+                <iframe 
+                    src="https://www.google.com/maps?q=Av.%20Dr.%20Jorge%20Tibiri%C3%A7%C3%A1,%2025,%20Centro,%20Pindamonhangaba%20-%20SP,%2012400-460&output=embed" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div>
+                <div class="logo-badge" style="display: inline-flex; margin-bottom: 10px;">Loja<span>7</span></div>
+                <p style="font-size: 0.9rem; opacity: 0.85;">Loja 7 Pindamonhangaba • Produtos incríveis por até R$ 7,99</p>
+            </div>
+
+            <div class="social-links">
+                <a href="https://instagram.com/loja7pindamonhangaba" target="_blank" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://wa.me/5554999633535" target="_blank" aria-label="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Av.+Dr.+Jorge+Tibiriçá,+25+-+Centro,+Pindamonhangaba+-+SP,+12400-460" target="_blank" aria-label="Google Maps">
+                    <i class="fa-solid fa-location-dot"></i>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Loja 7 Pindamonhangaba. Todos os direitos reservados.
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/5554999633535?text=Olá!%20Vim%20pelo%20site%20da%20Loja%207%20Pindamonhangaba!" target="_blank" class="whatsapp-float" aria-label="Conversar no WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Catalog Script -->
+    <script>
+        const products = [
+            {
+                name: "Garrafas para Academia",
+                category: "cozinha",
+                categoryLabel: "Cozinha & Fitness",
+                badge: "Mais Vendido",
+                icon: "fa-bottle-water",
+                price: "R$ 7,99",
+                unit: "cada",
+                features: ["Várias cores disponíveis", "Formato ergonômico", "Ideal para treino e dia a dia"]
+            },
+            {
+                name: "Agulha Desentupidora de Fogão",
+                category: "cozinha",
+                categoryLabel: "Utilidades",
+                badge: "Super Oferta",
+                badgeClass: "super-deal",
+                icon: "fa-fire-burner",
+                price: "R$ 3,00",
+                unit: "pacote",
+                features: ["Ideal para limpar furos do fogão", "Melhora a chama e economiza gás", "Super prático e resistente"]
+            },
+            {
+                name: "Bucha Vegetal 100% Natural",
+                category: "beleza",
+                categoryLabel: "Banho & Autocuidado",
+                badge: "Destaque",
+                icon: "fa-spa",
+                price: "R$ 7,99",
+                unit: "1 unidade",
+                features: ["Esponja 100% natural", "Esfoliação suave para o banho", "Alta durabilidade"]
+            },
+            {
+                name: "Organizador Multiuso Vazado",
+                category: "organizacao",
+                categoryLabel: "Organização",
+                badge: "Mais Vendido",
+                icon: "fa-box-open",
+                price: "R$ 7,99",
+                unit: "cada",
+                features: ["Organiza temperos e despensa", "Ideal para banheiro e lavanderia", "Design ventilado"]
+            },
+            {
+                name: "Paleta de Glitter Viva la Fiesta",
+                category: "beleza",
+                categoryLabel: "Maquiagem",
+                badge: "Novidade",
+                icon: "fa-sparkles",
+                price: "R$ 7,99",
+                unit: "cada",
+                features: ["Brilho intenso e fixação", "Cores vibrantes (SP Colors)", "Perfeita para festas e eventos"]
+            },
+            {
+                name: "Caneca de Vidro Colorida",
+                category: "cozinha",
+                categoryLabel: "Cozinha & Mesa",
+                badge: "Mais Vendido",
+                icon: "fa-mug-hot",
+                price: "R$ 7,99",
+                unit: "cada",
+                features: ["Vidro de alta qualidade", "Cores translúcidas modernas", "Ideal para café, chá e sucos"]
+            },
+            {
+                name: "Temperos Especiais Karpinski",
+                category: "cozinha",
+                categoryLabel: "Cozinha",
+                badge: "Mais Vendido",
+                icon: "fa-pepper-hot",
+                price: "R$ 7,99",
+                unit: "cada",
+                features: ["Sal do Himalaia, Chimichurri e mais", "Frasco prático para o preparo", "Mais sabor nas suas receitas"]
+            },
+            {
+                name: "Protetor de Porta Liso (80cm / 90cm)",
+                category: "organizacao",
+                categoryLabel: "Casa & Proteção",
+                badge: "Utilidade",
+                icon: "fa-door-closed",
+                price: "R$ 7,99",
+                unit: "cada",
+                features: ["Bloqueia insetos e poeira", "Reduz entrada de odores", "Disponível em 80cm e 90cm"]
+            },
+            {
+                name: "Escova Limpa Garrafas com Espuma",
+                category: "cozinha",
+                categoryLabel: "Limpeza",
+                badge: "Prático",
+                icon: "fa-broom",
+                price: "R$ 7,99",
+                unit: "cada",
+                features: ["Ponta em espuma para limpeza total", "Alcança cantos difíceis", "Ideal para garrafas, copos e mamadeiras"]
+            },
+            {
+                name: "Espátula Multiuso de Silicone",
+                category: "cozinha",
+                categoryLabel: "Cozinha",
+                badge: "Mais Vendido",
+                icon: "fa-utensils",
+                price: "R$ 7,99",
+                unit: "cada",
+                features: ["Silicone resistente e flexível", "Não risca panelas antiaderentes", "Acabamento sofisticado"]
+            },
+            {
+                name: "Pegador de Massa Cabo Madeira",
+                category: "cozinha",
+                categoryLabel: "Cozinha",
+                badge: "Novidade",
+                icon: "fa-bowl-food",
+                price: "R$ 7,99",
+                unit: "cada",
+                features: ["Silicone resistente até 180°C", "Cabo ergonômico em madeira", "Prático e versátil"]
+            },
+            {
+                name: "Porta Sal com Tampa",
+                category: "cozinha",
+                categoryLabel: "Cozinha",
+                badge: "Novo",
+                icon: "fa-jar",
+                price: "R$ 7,99",
+                unit: "cada",
+                features: ["Mantém o sal sempre sequinho", "Material resistente e fácil de limpar", "Design moderno para bancada"]
+            },
+            {
+                name: "Misturador de Bebidas Inox (Mixer)",
+                category: "cozinha",
+                categoryLabel: "Cozinha",
+                badge: "Destaque",
+                icon: "fa-blender",
+                price: "R$ 7,99",
+                unit: "cada",
+                features: ["Aço inox resistente", "Ideal para café, shakes e drinks", "Fácil de higienizar"]
+            },
+            {
+                name: "Bandeja de Acrílico Decorada",
+                category: "organizacao",
+                categoryLabel: "Decoração",
+                badge: "Estilo",
+                icon: "fa-tray",
+                price: "R$ 7,99",
+                unit: "cada",
+                features: ["Estampas marmorizadas modernas", "Ideal para cantinho do café ou lavabo", "Resistente e versátil"]
+            },
+            {
+                name: "Gancho Auto Adesivo (2 Unidades)",
+                category: "organizacao",
+                categoryLabel: "Organização",
+                badge: "Sem Furo",
+                icon: "fa-thumbtack",
+                price: "R$ 7,99",
+                unit: "cartela",
+                features: ["Não precisa furar a parede", "Fixação prática e resistente", "Ideal para toalhas e utensílios"]
+            },
+            {
+                name: "Copo Infantil com Alça e Bico",
+                category: "infantil",
+                categoryLabel: "Infantil",
+                badge: "Fofo",
+                icon: "fa-baby",
+                price: "R$ 7,99",
+                unit: "cada",
+                features: ["Estampas divertidas de bichinhos", "Alças laterais fáceis de segurar", "Tampa protetora higiênica"]
+            },
+            {
+                name: "Unhas Postiças Infantis Decoradas",
+                category: "infantil",
+                categoryLabel: "Infantil & Beleza",
+                badge: "Novidade",
+                icon: "fa-hand-sparkles",
+                price: "R$ 7,99",
+                unit: "cada",
+                features: ["Diversas estampas fofas", "Aplicação fácil e segura", "Cartela com 12 peças"]
+            },
+            {
+                name: "Mecha Colorida com Presilha",
+                category: "infantil",
+                categoryLabel: "Acessórios",
+                badge: "Sucesso",
+                icon: "fa-ribbon",
+                price: "R$ 7,99",
+                unit: "cada",
+                features: ["Alongamento colorido temporário", "Presilha tic-tac prática e segura", "Fácil de colocar e remover"]
+            },
+            {
+                name: "Garfinho de Bambu Decorado (20 un.)",
+                category: "cozinha",
+                categoryLabel: "Festas & Petiscos",
+                badge: "Festas",
+                icon: "fa-champagne-glasses",
+                price: "R$ 7,99",
+                unit: "pacote",
+                features: ["Ideal para petiscos e tábuas de frios", "Ótimo para chá de cozinha e eventos", "Bambu ecológico com detalhe"]
+            },
+            {
+                name: "Taça de Vidro / Kit Acessórios",
+                category: "organizacao",
+                categoryLabel: "Variedades",
+                badge: "Achadinho",
+                icon: "fa-wine-glass",
+                price: "R$ 7,99",
+                unit: "cada",
+                features: ["Opções para mesa posta e presentes", "Reposição semanal na loja", "Preço máximo garantido"]
+            }
+        ];
+
+        const grid = document.getElementById('productsGrid');
+        const searchInput = document.getElementById('searchInput');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+
+        let currentFilter = 'todos';
+        let currentSearch = '';
+
+        function renderProducts() {
+            const filtered = products.filter(item => {
+                const matchesCategory = currentFilter === 'todos' || item.category === currentFilter;
+                const matchesSearch = item.name.toLowerCase().includes(currentSearch.toLowerCase()) ||
+                                      item.categoryLabel.toLowerCase().includes(currentSearch.toLowerCase()) ||
+                                      item.features.some(f => f.toLowerCase().includes(currentSearch.toLowerCase()));
+                return matchesCategory && matchesSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div style="grid-column: 1 / -1; text-align: center; padding: 40px; background: #fff; border-radius: 16px; border: 1px solid #E2E8F0;">
+                        <p style="font-size: 1.1rem; font-weight: 700; color: var(--primary-blue);">Nenhum produto encontrado com "${currentSearch}".</p>
+                        <p style="color: var(--text-muted); margin-top: 6px;">Chame a gente no WhatsApp para verificar se temos na loja física!</p>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(item => {
+                const whatsappMsg = encodeURIComponent(`Olá! Vi o produto "${item.name}" (${item.price}) no site da Loja 7 Pindamonhangaba e gostaria de saber se ainda tem disponível!`);
+                const priceClass = item.price === "R$ 3,00" ? "price-tag highlight-green" : "price-tag";
+                const badgeClass = item.badgeClass ? `product-badge ${item.badgeClass}` : "product-badge";
+
+                return `
+                    <div class="product-card">
+                        <span class="${badgeClass}">${item.badge}</span>
+                        <div class="product-visual">
+                            <i class="fa-solid ${item.icon}"></i>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-category">${item.categoryLabel}</span>
+                            <h3 class="product-title">${item.name}</h3>
+                            <ul class="product-features">
+                                ${item.features.map(f => `<li><i class="fa-solid fa-circle-check"></i> ${f}</li>`).join('')}
+                            </ul>
+                            <div class="product-footer">
+                                <div class="price-box">
+                                    <small>Apenas (${item.unit})</small>
+                                    <span class="${priceClass}">${item.price}</span>
+                                </div>
+                                <a href="https://wa.me/5554999633535?text=${whatsappMsg}" target="_blank" class="btn-zap-item">
+                                    <i class="fa-brands fa-whatsapp"></i> Consultar
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                currentFilter = btn.dataset.filter;
+                renderProducts();
+            });
+        });
+
+        searchInput.addEventListener('input', (e) => {
+            currentSearch = e.target.value;
+            renderProducts();
+        });
+
+        renderProducts();
+    </script>
+</body>
+</html>
